@@ -16,6 +16,7 @@ Kosten energie productie
 
 Denktanks
 * RethinkX - energy transition report: ‘100% Solar, Wind, and Batteries is Just the Beginning’ https://www.rethinkx.com/energy
+* DNV Energy Transition Outlook - The rise of renewables https://www.dnv.com/energy-transition-outlook/rise-of-renewables.html#
 
 internationaal
 * IRENA - International Renewable Energy Agency over Nederland - updated August 2022 https://www.irena.org/-/media/Files/IRENA/Agency/Statistics/Statistical_Profiles/Europe/Netherlands_Europe_RE_SP.pdf?country=Netherlands&regionID=&countryID=1f5b0a53-2db6-4c50-8856-035e05f776bf
